@@ -6,10 +6,10 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eshwar-g-27576127a/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eshwarg8722@gmail.com)
-[![Portfolio](https://img.shields.io/badge/My_Portfolio_Website-FF5722?style=for-the-badge&logo=www&logoColor=white)](https://eshwarg14.github.io/eshwarg14/)
-[![Profile Views](https://komarev.com/ghpvc/?username=eshwarg14&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/eshwarg14)
+[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/eshwar-g-27576127a/)
+[[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:eshwarg8722@gmail.com)
+[[https://img.shields.io/badge/My_Portfolio_Website-FF5722?style=for-the-badge&logo=www&logoColor=white]](https://eshwarg14.github.io/eshwarg14/)
+[[https://komarev.com/ghpvc/?username=eshwarg14&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS]](https://github.com/eshwarg14)
 
 </div>
 
@@ -33,34 +33,34 @@ What I care about most is the gap between raw data and a decision someone can ac
 
 **Core Languages**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/eshwarg14?tab=repositories&q=&type=&language=python)
-[![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)](#)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#)
-[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](#)
+[[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]](https://github.com/eshwarg14?tab=repositories&q=&type=&language=python)
+[[https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white]](#)
+[[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white]](#)
+[[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white]](#)
 
 **Data & ML**
 
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](#)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](#)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](#)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)](#)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](#)
+[[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white]](#)
+[[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white]](#)
+[[https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white]](#)
+[[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white]](#)
+[[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white]](#)
 
 **Computer Vision & AI**
 
-[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](#)
-[![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white)](#)
+[[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white]](#)
+[[https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white]](#)
 
 **Big Data & Infra**
 
-[![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)](#)
-[![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](#)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
+[[https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black]](#)
+[[https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white]](#)
+[[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black]](#)
 
 **Hardware**
 
-[![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](#)
-[![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)](#)
+[[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white]](#)
+[[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white]](#)
 
 </div>
 
@@ -72,6 +72,14 @@ What I care about most is the gap between raw data and a decision someone can ac
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**ClassLoop**](https://github.com/eshwarg14/ClassLoop) | Autonomous lecture intelligence platform using the Omi wearable pendant to detect confusion windows and generate study notes, active-recall quizzes, and spaced-repetition `.ics` schedules. | TypeScript · Python · FastAPI · React · SQLite · Qdrant |
+| [**WayLens**](https://github.com/eshwarg14/WayLens) | On-device AI navigation assistant for visually impaired students using OCR, CLIP visual localization, Dijkstra routing, and local Llama 3.2 voice guidance. | Python · FastAPI · OCR · CLIP · Llama 3.2 · Stable Diffusion |
+| [**EchoMind**](https://github.com/RESHIDUAL/EchoMind) | Executive intelligence platform converting meeting dialogue into verified decisions, tasks, Drive sync, and citation-backed answers with HITL review (`RESHIDUAL`). | Python · FastAPI · React · PostgreSQL · Qdrant Cloud · Docker |
+| [**Reshidual-Agent**](https://github.com/RESHIDUAL/Reshidual-Agent) | Local-first AI development OS with sub-10ms semantic retrieval, privacy auditing, multi-source ingestion, voice copilot, and local code repair (`RESHIDUAL`). | TypeScript · Python · FastAPI · LangChain · Ollama |
+| [**Meetlytic**](https://github.com/RESHIDUAL/Meetlytic) | Offline edge meeting intelligence platform turning spoken discussions, transcripts, and audio into verified business records and executive reports (`RESHIDUAL`). | Python · FastAPI · NLP · LLMs |
+| [**CTAI**](https://github.com/RESHIDUAL/CTAI) | Governed clinical trial screening platform with HL7 FHIR R4 parsing, HIPAA Safe Harbor PHI scrubbing, deterministic matching, and FDA-style audit dossiers (`RESHIDUAL`). | Python · Lyzr Agent API · HL7 FHIR R4 · Docker |
+| [**Neuro-Monitor**](https://github.com/RESHIDUAL/Neuro-Monitor) | Wearable edge screening prototype using ESP8266 IMU wristbands, a live FastAPI dashboard, and an offline TFLite Android app for tremor and seizure monitoring (`RESHIDUAL`). | Python · FastAPI · TensorFlow Lite · React Native · ESP8266 |
+| [**AgriML**](https://github.com/RESHIDUAL/AgriML) | Smart agriculture ML system recommending ideal crops from soil and weather data and detecting plant diseases from leaf photos (`RESHIDUAL`). | Python · scikit-learn · Pandas · OpenCV |
 | [**BigData-Analytics-Portfolio**](https://github.com/eshwarg14/BigData-Analytics-Portfolio) | A comprehensive collection of big data processing and analytics projects. | Hadoop · Kafka · Pig Latin · Python |
 | [**Computer-Vision-Projects**](https://github.com/eshwarg14/Computer-Vision-Projects) | Real-time emotion recognition, drowsiness detection, gesture control, pose estimation | Python · OpenCV · MediaPipe |
 | [**AI-ML**](https://github.com/eshwarg14/AI-ML) | Health risk predictor, weather forecasting, fake news detector, crop disease detection | Python · scikit-learn · Pandas |
@@ -95,9 +103,9 @@ What I care about most is the gap between raw data and a decision someone can ac
 
 <div align="center">
 
-[![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/eshwarg14&query=$.public_repos&label=Public%20Repos&color=0e75b6&style=for-the-badge&logo=github&logoColor=white)](https://github.com/eshwarg14?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/eshwarg14?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white)](https://github.com/eshwarg14?tab=followers)
-[![Stars](https://img.shields.io/github/stars/eshwarg14?label=Total%20Stars&style=for-the-badge&color=0e75b6&logo=github&logoColor=white)](https://github.com/eshwarg14)
+[[https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/eshwarg14&query=$.public_repos&label=Public%20Repos&color=0e75b6&style=for-the-badge&logo=github&logoColor=white]](https://github.com/eshwarg14?tab=repositories)
+[[https://img.shields.io/github/followers/eshwarg14?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white]](https://github.com/eshwarg14?tab=followers)
+[[https://img.shields.io/github/stars/eshwarg14?label=Total%20Stars&style=for-the-badge&color=0e75b6&logo=github&logoColor=white]](https://github.com/eshwarg14)
 
 </div>
 
