@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0e75b6&height=200&section=header&text=Eshwar%20G&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20·%20Statistician%20·%20AI%2FML%20Developer%20·%20Creative%20Technologist&descAlignY=60&descSize=18&descColor=a0c4ff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0e75b6&height=200&section=header&text=Eshwar%20G&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20·%20Statistician%20·%20AI%2FML%20Developer%20·%20Creative%20Technologist&descAlignY=60&descSize=18&descColor=a0c4ff&animation=fadeIn" width="100%" />
 
 </div>
 
 <div align="center">
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/eshwar-g-27576127a/)
-[[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:eshwarg8722@gmail.com)
-[[https://img.shields.io/badge/My_Portfolio_Website-FF5722?style=for-the-badge&logo=www&logoColor=white]](https://eshwarg14.github.io/eshwarg14/)
-[[https://komarev.com/ghpvc/?username=eshwarg14&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS]](https://github.com/eshwarg14)
+<a href="https://www.linkedin.com/in/eshwar-g-27576127a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:eshwarg8722@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://eshwarg14.github.io/eshwarg14/"><img src="https://img.shields.io/badge/My_Portfolio_Website-FF5722?style=for-the-badge&logo=www&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/eshwarg14"><img src="https://komarev.com/ghpvc/?username=eshwarg14&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" /></a>
 
 </div>
 
@@ -33,42 +33,50 @@ What I care about most is the gap between raw data and a decision someone can ac
 
 **Core Languages**
 
-[[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]](https://github.com/eshwarg14?tab=repositories&q=&type=&language=python)
-[[https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white]](#)
-[[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white]](#)
-[[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white]](#)
+<p>
+  <a href="https://github.com/eshwarg14?tab=repositories&q=&type=&language=python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+</p>
 
 **Data & ML**
 
-[[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white]](#)
-[[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white]](#)
-[[https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white]](#)
-[[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white]](#)
-[[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white]](#)
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
 **Computer Vision & AI**
 
-[[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white]](#)
-[[https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white]](#)
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+</p>
 
 **Big Data & Infra**
 
-[[https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black]](#)
-[[https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white]](#)
-[[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black]](#)
+<p>
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
 **Hardware**
 
-[[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white]](#)
-[[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white]](#)
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+</p>
 
 </div>
 
 ---
 
 ## Featured Projects
-
-<div align="center">
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -87,15 +95,13 @@ What I care about most is the gap between raw data and a decision someone can ac
 | [**Natural-Language-Processing**](https://github.com/eshwarg14/Natural-Language-Processing) | Spam detection, voice assistant, chatbot, news summariser | Python · NLP |
 | [**Braille-Writer-Arduino**](https://github.com/eshwarg14/Braille_writer_arduino) | Joystick-controlled Braille writer with MAX7219 LED matrix output | C++ · Arduino |
 
-</div>
-
 ---
 
 ## Contributions
 
 <div align="center">
 
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
 </div>
 
@@ -103,17 +109,16 @@ What I care about most is the gap between raw data and a decision someone can ac
 
 <div align="center">
 
-[[https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/eshwarg14&query=$.public_repos&label=Public%20Repos&color=0e75b6&style=for-the-badge&logo=github&logoColor=white]](https://github.com/eshwarg14?tab=repositories)
-[[https://img.shields.io/github/followers/eshwarg14?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white]](https://github.com/eshwarg14?tab=followers)
-[[https://img.shields.io/github/stars/eshwarg14?label=Total%20Stars&style=for-the-badge&color=0e75b6&logo=github&logoColor=white]](https://github.com/eshwarg14)
+<a href="https://github.com/eshwarg14?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/eshwarg14&query=$.public_repos&label=Public%20Repos&color=0e75b6&style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" /></a>
+<a href="https://github.com/eshwarg14?tab=followers"><img src="https://img.shields.io/github/followers/eshwarg14?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white" alt="Followers" /></a>
+<a href="https://github.com/eshwarg14"><img src="https://img.shields.io/github/stars/eshwarg14?label=Total%20Stars&style=for-the-badge&color=0e75b6&logo=github&logoColor=white" alt="Total Stars" /></a>
 
 </div>
-
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:1a1f35,100:0d1117&height=120&section=footer&text=Open%20to%20Data%20Analyst%20·%20Data%20Science%20·%20AI%2FML%20roles&fontSize=16&fontColor=a0c4ff&fontAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:1a1f35,100:0d1117&height=120&section=footer&text=Open%20to%20Data%20Analyst%20·%20Data%20Science%20·%20AI%2FML%20roles&fontSize=16&fontColor=a0c4ff&fontAlignY=65" width="100%" />
 
 </div>
