@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eshwar G: AI and Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="world14/tour.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/phaser@3.87.0/dist/phaser.min.js"></script>
+  <script defer src="world14/assets_data.js"></script>
+  <script defer src="world14/data.js"></script>
+  <script defer src="world14/tour.js"></script>
+</head>
+<body>
+  <div id="phaser-root" aria-hidden="true"></div>
+
+  <header class="tour-hud">
+    <div class="hud-row">
+      <a class="brand-name" href="#top">Eshwar G.</a>
+      <nav class="desktop-nav tour-only" aria-label="Sections">
+        <button class="ui-btn sec-btn active" data-sec="intro" type="button">Intro</button>
+        <button class="ui-btn sec-btn" data-sec="about" type="button">About</button>
+        <button class="ui-btn sec-btn" data-sec="skills" type="button">Skills</button>
+        <button class="ui-btn sec-btn" data-sec="projects" type="button">Projects</button>
+        <button class="ui-btn sec-btn" data-sec="experience" type="button">Experience</button>
+        <button class="ui-btn sec-btn" data-sec="contact" type="button">Contact</button>
+      </nav>
+    </div>
+    <div class="hud-row">
+      <span id="sky-badge" class="sky-badge tour-only">Morning: Street</span>
+      <button id="btn-menu" class="ui-btn mobile-menu-btn tour-only" type="button">Menu</button>
+      <button id="btn-plain" class="ui-btn" type="button" aria-pressed="false">Plain view</button>
+    </div>
+  </header>
+
+  <!-- Phone Section Menu Dropdown -->
+  <nav id="mobile-dropdown" class="mobile-dropdown" hidden aria-label="Mobile Sections">
+    <button class="ui-btn sec-btn" data-sec="intro" type="button">Intro</button>
+    <button class="ui-btn sec-btn" data-sec="about" type="button">About</button>
+    <button class="ui-btn sec-btn" data-sec="skills" type="button">Skills</button>
+    <button class="ui-btn sec-btn" data-sec="projects" type="button">Projects</button>
+    <button class="ui-btn sec-btn" data-sec="experience" type="button">Experience</button>
+    <button class="ui-btn sec-btn" data-sec="contact" type="button">Contact</button>
+  </nav>
+
+  <!-- Speech Bubble above Mini-Me's head (no Read Card, no popups) -->
+  <aside id="head-bubble" class="head-bubble" aria-live="polite" title="Tap for next">
+    <div class="bubble-head">
+      <h1 id="bubble-title" class="bubble-title"></h1>
+      <span id="bubble-step" class="bubble-step"></span>
+    </div>
+    <p id="bubble-text" class="bubble-text"></p>
+    <div id="bubble-actions" class="bubble-actions"></div>
+  </aside>
+
+  <!-- Project Choice Board in the Lab -->
+  <section id="project-board" class="project-board" hidden aria-label="Choose a Project">
+    <h2 class="board-title">Choose a Project</h2>
+    <p class="board-sub">Pick any project to walk to its station, or tour them all.</p>
+    <div id="board-grid" class="board-grid"></div>
+    <div class="board-footer">
+      <button id="btn-show-all" class="ui-btn primary" type="button">Show me all</button>
+      <button id="btn-skip-proj" class="ui-btn" type="button">Skip projects</button>
+    </div>
+  </section>
+
+  <!-- Bottom Progress Map + Transport -->
+  <div class="bottom-dock">
+    <div class="progress-map" aria-label="Journey Progress Map">
+      <button class="pmap-node active" data-place="street" type="button">Street</button>
+      <button class="pmap-node" data-place="room" type="button">Room</button>
+      <button class="pmap-node" data-place="lab" type="button">Lab</button>
+      <button class="pmap-node" data-place="workshop" type="button">Workshop</button>
+      <button class="pmap-node" data-place="hill" type="button">Hill</button>
+      <button class="pmap-node" data-place="rooftop" type="button">Rooftop</button>
+    </div>
+    <nav class="tour-controls" aria-label="Tour Controls">
+      <button id="btn-back" class="ui-btn" type="button">Back</button>
+      <button id="btn-pause" class="ui-btn primary" type="button" aria-pressed="false">Pause</button>
+      <button id="btn-next" class="ui-btn" type="button">Next</button>
+    </nav>
+  </div>
+
+  <!-- Welcome info.md Pixelated File Modal on Page Open -->
+  <section id="info-modal" class="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-heading">
+    <div class="info-titlebar">
+      <span class="info-file-icon" aria-hidden="true">MD</span>
+      <span class="info-filename">info.md</span>
+      <button id="btn-info-close" class="ui-btn info-close-btn" type="button" aria-label="Close info.md">X</button>
+    </div>
+    <div class="info-body">
+      <h2 id="info-heading" class="info-heading">Welcome to my Portfolio</h2>
+      <p class="info-copy">Welcome to my Portfolio page! You can explore my work in two ways: follow the interactive pixel-art story with Mini-Me, or browse everything at a glance in the static Plain view.</p>
+      <div class="info-actions">
+        <button id="btn-start-story" class="ui-btn primary" type="button">Start Story Tour</button>
+        <button id="btn-open-static" class="ui-btn" type="button">Open Static View</button>
+      </div>
+    </div>
+  </section>
+
+  <main id="plain-view" aria-label="Plain Portfolio View"></main>
+</body>
+</html>
